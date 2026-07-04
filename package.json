@@ -1,0 +1,19 @@
+{
+  "name": "playwright-ae-demo",
+  "version": "1.0.0",
+  "description": "Data-Driven POM Framework for AutomationExercise.com using Playwright + TypeScript",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^26.1.0",
+    "allure-playwright": "^3.0.0",
+    "typescript": "^5.4.5",
+    "xlsx": "^0.18.5"
+  }
+}
